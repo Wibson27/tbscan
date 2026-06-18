@@ -1,0 +1,61 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Xcode
+build/
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode user-specific state (keep .pbxproj, drop user state)
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Build artefacts
+*.dSYM.zip
+*.dSYM
+*.ipa
+*.app
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.pins
+Package.resolved
+
+# CocoaPods (not used here, but defensive)
+Pods/
+
+# Carthage
+Carthage/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Editor noise
+*.swp
+*~
+.vscode/
+.idea/
+
+# Project-local
+/tmp_screenshots/
+/wire_pbxproj.py
+/patch_pbxproj.py
+*.bak
+
+# Optional: ignore the .mlmodel if it's heavy and you'd rather distribute it via Releases
+# tbscan/Services/ChestXRayModel.mlmodel
